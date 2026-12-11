@@ -2009,6 +2009,146 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "relate-by-neo4j-hackathon-2026",
+      "name": "Relate by Neo4j Hackathon",
+      "organizer": "Neo4j",
+      "url": "https://relate.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-11",
+      "ends_on": "2026-12-11",
+      "deadline": "2026-12-11",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://relate.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "creators-ai-winter-challenge-2026",
+      "name": "Creators AI Winter Challenge",
+      "organizer": "Creators AI ",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-19",
+      "ends_on": "2026-12-12",
+      "deadline": "2026-12-12",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "fintech"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://creators-ai-winter-challenge.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "dev-winter-of-creativity-2026",
+      "name": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "url": "https://devwoc.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-02",
+      "ends_on": "2026-12-12",
+      "deadline": "2026-12-12",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://devwoc.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "build-4-all-2026",
+      "name": "BUILD 4 ALL",
+      "organizer": "CS4ALL",
+      "url": "https://build4all.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-05",
+      "ends_on": "2026-12-12",
+      "deadline": "2026-12-12",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "education",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://build4all.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "westlake-chaparrals-hack-2026",
+      "name": "Westlake_Chaparrals_Hack",
+      "organizer": "Westlake High School",
+      "url": "https://chaparrals.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-05",
+      "ends_on": "2026-12-12",
+      "deadline": "2026-12-12",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://chaparrals.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "innovateher-hackathon-girls-who-code-2026",
       "name": "InnovateHER Hackathon: Girls Who Code",
       "organizer": "Girls Who Code",
@@ -2036,6 +2176,139 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "bitsxlamarato-2026",
+      "name": "bitsxlaMarató 2026",
+      "organizer": "Hackers@UPC",
+      "url": "https://bitsxlamarato-2026.devpost.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": null,
+        "country": null,
+        "venue": "FIB(Facultat d'Informàtica de Barcelona)"
+      },
+      "starts_on": "2026-12-11",
+      "ends_on": "2026-12-13",
+      "deadline": "2026-12-13",
+      "prize": {
+        "amount": 400.0,
+        "currency": "EUR",
+        "text": "€400"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "health",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://bitsxlamarato-2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "ai-sprouts-winter-hackathon-2026",
+      "name": "AI Sprouts Winter Hackathon",
+      "organizer": "AI Sprouts",
+      "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-12",
+      "ends_on": "2026-12-13",
+      "deadline": "2026-12-13",
+      "prize": {
+        "amount": 100.0,
+        "currency": "USD",
+        "text": "$100"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hackfinity27-2026",
+      "name": "Hackfinity27",
+      "organizer": null,
+      "url": "https://hackfinity27.devfolio.co/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-16",
+      "ends_on": "2026-12-19",
+      "deadline": "2026-12-14",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 3
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://hackfinity27.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hacknorth-polar-edition-2026",
+      "name": "HackNorth: Polar Edition",
+      "organizer": null,
+      "url": "https://hacknorth.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Chennai",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2026-12-17",
+      "ends_on": "2026-12-18",
+      "deadline": "2026-12-14",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 5
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://hacknorth.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "qnx-global-hackathon-2026",
@@ -2137,6 +2410,95 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "ml-empowerment-build-challenge-4-0-250k-in-prizes-2026",
+      "name": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "organizer": "ML Empowerment Foundation",
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-01",
+      "ends_on": "2026-12-16",
+      "deadline": "2026-12-16",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ml-build-challenge-4.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "meltdown-hacks-2026",
+      "name": "Meltdown Hacks",
+      "organizer": "Markham Hackers",
+      "url": "https://meltdown-hacks.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-10",
+      "ends_on": "2026-12-16",
+      "deadline": "2026-12-16",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "games"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://meltdown-hacks.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "arioron-think-2026",
+      "name": "Arioron Think 2026",
+      "organizer": "Arioron",
+      "url": "https://arioron-think-2026.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-10",
+      "ends_on": "2026-12-17",
+      "deadline": "2026-12-17",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "education",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://arioron-think-2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "ai-agents-for-founders-challenge-hetic-2026",
       "name": "AI Agents for Founders Challenge — HETIC 2026",
       "organizer": "HETIC",
@@ -2167,6 +2529,264 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "innovate-for-impact-2026",
+      "name": "Innovate for Impact",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://innovate-for-impact-32265.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-29",
+      "ends_on": "2026-12-18",
+      "deadline": "2026-12-18",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "open",
+        "education"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://innovate-for-impact-32265.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hack4service-acesshack-2026",
+      "name": "Hack4Service: AcessHack",
+      "organizer": "Hack4Service",
+      "url": "https://hack4service-neurohack.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-07",
+      "ends_on": "2026-12-18",
+      "deadline": "2026-12-18",
+      "prize": {
+        "amount": 35.0,
+        "currency": "USD",
+        "text": "$35"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "education",
+        "health"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://hack4service-neurohack.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "ryze-hacks-2026",
+      "name": "Ryze Hacks 2026",
+      "organizer": "ryze",
+      "url": "https://ryzehacks.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-10",
+      "ends_on": "2026-12-18",
+      "deadline": "2026-12-18",
+      "prize": {
+        "amount": 3260.0,
+        "currency": "USD",
+        "text": "$3,260"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "education",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ryzehacks.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "women-in-data-2026",
+      "name": "Women in Data 2026",
+      "organizer": "women in data",
+      "url": "https://women-in-data-2026.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-15",
+      "ends_on": "2026-12-18",
+      "deadline": "2026-12-18",
+      "prize": {
+        "amount": 500.0,
+        "currency": "EUR",
+        "text": "€500"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "education",
+        "fintech",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://women-in-data-2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "stem-for-tomorrow-2026",
+      "name": "STEM For Tomorrow",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://stem-for-tomorrow.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-30",
+      "ends_on": "2026-12-19",
+      "deadline": "2026-12-19",
+      "prize": {
+        "amount": 100.0,
+        "currency": "USD",
+        "text": "$100"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "open",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://stem-for-tomorrow.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "global-perceive-drawing-challenge-2026",
+      "name": "Global Perceive Drawing Challenge",
+      "organizer": "Perceive",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-23",
+      "ends_on": "2026-12-20",
+      "deadline": "2026-12-20",
+      "prize": {
+        "amount": 50.0,
+        "currency": "USD",
+        "text": "$50"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://perceive-drawing-challenge.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hackstead-winterfest-2026",
+      "name": "Hackstead: Winterfest",
+      "organizer": "Hackstead",
+      "url": "https://hackstead.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-06",
+      "ends_on": "2026-12-20",
+      "deadline": "2026-12-20",
+      "prize": {
+        "amount": 2930.0,
+        "currency": "USD",
+        "text": "$2,930"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://hackstead.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "ovo-hack-48-2026",
+      "name": "OVO Hack 48",
+      "organizer": "Ovo Talent",
+      "url": "https://ovo-hack-48.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-18",
+      "ends_on": "2026-12-20",
+      "deadline": "2026-12-20",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ovo-hack-48.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "arbiter-hacks-v1-2026",
@@ -2267,6 +2887,35 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "frontier-26-2026",
+      "name": "FRONTIER//26",
+      "organizer": "LoveHack",
+      "url": "https://frontier26.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-04",
+      "ends_on": "2026-12-24",
+      "deadline": "2026-12-24",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://frontier26.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "genhacks-2026",
       "name": "GenHacks",
       "organizer": "Shail & Sharaf",
@@ -2301,6 +2950,299 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "biodiscovery-exploring-the-science-of-life-2026",
+      "name": "BioDiscovery: Exploring the Science of Life",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://biodiscovery.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-05",
+      "ends_on": "2026-12-26",
+      "deadline": "2026-12-26",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "education"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://biodiscovery.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "genomex-decoding-the-blueprint-of-life-2026",
+      "name": "GenomeX: Decoding the Blueprint of Life",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://genomex.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-05",
+      "ends_on": "2026-12-26",
+      "deadline": "2026-12-26",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "open",
+        "education"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://genomex.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "neuroquest-exploring-the-science-of-the-mind-2026",
+      "name": "NeuroQuest - Exploring the Science of the Mind",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://neuro-quest.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-05",
+      "ends_on": "2026-12-26",
+      "deadline": "2026-12-26",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://neuro-quest.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "computational-science-challenge-2026",
+      "name": "Computational Science Challenge",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://computational-science.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-10",
+      "ends_on": "2026-12-26",
+      "deadline": "2026-12-26",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "education"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://computational-science.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "future-materials-2026",
+      "name": "Future Materials",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://future-materials.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-10",
+      "ends_on": "2026-12-26",
+      "deadline": "2026-12-26",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://future-materials.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "smart-infrastructure-2026",
+      "name": "Smart Infrastructure",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://smart-infrastructure.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-10",
+      "ends_on": "2026-12-26",
+      "deadline": "2026-12-26",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "education"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://smart-infrastructure.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "ai-for-humanity-2026",
+      "name": "AI for Humanity",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://ai-for-humanity.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-05",
+      "ends_on": "2026-12-27",
+      "deadline": "2026-12-27",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ai-for-humanity.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "forgehacks-december-2026",
+      "name": "ForgeHacks December 2026",
+      "organizer": "ForgeHacks",
+      "url": "https://forgehacks-december-2026.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-20",
+      "ends_on": "2026-12-27",
+      "deadline": "2026-12-27",
+      "prize": {
+        "amount": 29961.0,
+        "currency": "USD",
+        "text": "$29,961"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://forgehacks-december-2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "global-fintech-innovation-challenge-2026",
+      "name": "Global FinTech Innovation Challenge 2026",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://global-fintech-2026.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-20",
+      "ends_on": "2026-12-27",
+      "deadline": "2026-12-27",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "fintech",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://global-fintech-2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "urbanforge-engineering-tomorrow-s-cities-2026",
+      "name": "UrbanForge: Engineering Tomorrow's Cities",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://urbanforge.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-28",
+      "deadline": "2026-12-28",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "education"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://urbanforge.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "hacksprint-3-0-2027",
       "name": "Hacksprint 3.0",
       "organizer": null,
@@ -2328,6 +3270,69 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "constructed-2026",
+      "name": "ConstructEd 2026",
+      "organizer": "LeapOn",
+      "url": "https://constructed-2026.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-08",
+      "ends_on": "2026-12-29",
+      "deadline": "2026-12-29",
+      "prize": {
+        "amount": 500.0,
+        "currency": "USD",
+        "text": "$500"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "education",
+        "ai",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://constructed-2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "winter-of-code-6-0-2027",
+      "name": "Winter of Code 6.0",
+      "organizer": null,
+      "url": "https://woc6.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": null,
+      "starts_on": "2027-01-09",
+      "ends_on": "2027-01-19",
+      "deadline": "2026-12-30",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 1
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://woc6.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "innerve-11-0-2027",
@@ -2361,6 +3366,163 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "global-open-source-competition-elite-coders-winter-of-code-2026",
+      "name": "Global Open source competition (Elite Coders Winter of Code)",
+      "organizer": "elite coders",
+      "url": "https://ecwoc.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-29",
+      "ends_on": "2026-12-31",
+      "deadline": "2026-12-31",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ecwoc.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "305-codefest-edition-december-2026-305hackathons-vercel-app-2026",
+      "name": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+      "organizer": "COLORSTACKatFIU",
+      "url": "https://305codefestdec2026.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-31",
+      "deadline": "2026-12-31",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "security",
+        "education"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://305codefestdec2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "zyrelyx-global-ai-hackathon-2026",
+      "name": "Zyrelyx Global AI Hackathon",
+      "organizer": "Zyrelyx",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-01",
+      "ends_on": "2026-12-31",
+      "deadline": "2026-12-31",
+      "prize": {
+        "amount": 15000.0,
+        "currency": "USD",
+        "text": "$15,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "csai-research-winter-26-2026",
+      "name": "CSAI RESEARCH | WINTER 26",
+      "organizer": "Cal Poly San Luis Obispo",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-08",
+      "ends_on": "2026-12-31",
+      "deadline": "2026-12-31",
+      "prize": {
+        "amount": 1000.0,
+        "currency": "USD",
+        "text": "$1,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://csai-research-winter-26.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hackthefashion-global-26-2026",
+      "name": "HackTheFashion Global'26",
+      "organizer": "AI SKILLS LAB KIET",
+      "url": "https://hackthefashion-global-26.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-08",
+      "ends_on": "2026-12-31",
+      "deadline": "2026-12-31",
+      "prize": {
+        "amount": 5000.0,
+        "currency": "USD",
+        "text": "$5,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "open",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://hackthefashion-global-26.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "evensonarisnord-2026",
@@ -2423,11 +3585,16 @@
           "kind": "devfolio",
           "url": "https://techacks05.devfolio.co/",
           "seen_at": "2026-11-11T22:44:22Z"
+        },
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/techacks-5-0",
+          "seen_at": "2026-12-11T21:44:33Z"
         }
       ],
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
-      "updated_at": "2026-11-11T22:44:22Z"
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "goa-buildathon-27-2027",
@@ -2561,6 +3728,66 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "codethecure-winter-hackathon-advancing-the-future-of-oncology-2026",
+      "name": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "organizer": "CodeTheCure",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-19",
+      "ends_on": "2027-01-06",
+      "deadline": "2027-01-06",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "education",
+        "health",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://codethecure-winter-hackathon.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "ai-in-finance-investing-financial-decisions-2026",
+      "name": "AI in Finance: Investing & Financial Decisions",
+      "organizer": "Open Health AI Collective",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-10",
+      "ends_on": "2027-01-10",
+      "deadline": "2027-01-10",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "fintech",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ai-in-finance-investing.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "checkpoint-1-games-for-good-2027",
       "name": "checkpoint 1 — games for good",
       "organizer": "Checkpoint",
@@ -2626,6 +3853,135 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "peakhacks-2027",
+      "name": "PeakHacks 2027",
+      "organizer": null,
+      "url": "https://peakhacks-2027.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Hamirpur",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-01-16",
+      "ends_on": "2027-01-17",
+      "deadline": "2027-01-10",
+      "prize": null,
+      "team": {
+        "min": 2,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://peakhacks-2027.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "open-agentic-web-challenge-2026",
+      "name": "Open Agentic Web Challenge",
+      "organizer": "Cognizant",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-11",
+      "ends_on": "2027-01-11",
+      "deadline": "2027-01-11",
+      "prize": {
+        "amount": 10000.0,
+        "currency": "USD",
+        "text": "$10,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://cognizant-agenticweb.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "csaic-hack-ai-thon-2027",
+      "name": "CSAIC Hack-AI-Thon",
+      "organizer": "Computer Science and AI Circle @ IISH",
+      "url": "https://csaic-hackaithon.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-01-08",
+      "ends_on": "2027-01-11",
+      "deadline": "2027-01-11",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "education",
+        "ai",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://csaic-hackaithon.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "cloud9-x-jetbrains-sky-s-the-limit-hackathon-2026",
+      "name": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "organizer": "Cloud9",
+      "url": "https://cloud9.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-17",
+      "ends_on": "2027-01-12",
+      "deadline": "2027-01-12",
+      "prize": {
+        "amount": 25000.0,
+        "currency": "USD",
+        "text": "$25,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "games",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://cloud9.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "syntax-summit-2026",
@@ -2744,11 +4100,49 @@
           "kind": "devfolio",
           "url": "https://makeathon-9.devfolio.co/",
           "seen_at": "2026-11-11T22:44:22Z"
+        },
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/makeathon-9-0",
+          "seen_at": "2026-12-11T21:44:33Z"
         }
       ],
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
-      "updated_at": "2026-11-11T22:44:22Z"
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "convergence-1-0-2027",
+      "name": "Convergence-1.0",
+      "organizer": null,
+      "url": "https://convergence2027.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Kalyani",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-02-05",
+      "ends_on": "2027-02-06",
+      "deadline": "2027-01-15",
+      "prize": null,
+      "team": {
+        "min": 2,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://convergence2027.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "coderave-2-0-2027",
@@ -2778,6 +4172,134 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "minefesto-2k27-2027",
+      "name": "Minefesto 2K27",
+      "organizer": null,
+      "url": "https://minefesto2k27.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Kolkata",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-02-13",
+      "ends_on": "2027-02-14",
+      "deadline": "2027-01-15",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://minefesto2k27.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "doubleslash-5-0-2027",
+      "name": "doubleSlash 5.0",
+      "organizer": null,
+      "url": "https://doubleslash5.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Bidhannagar",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-02-27",
+      "ends_on": "2027-02-28",
+      "deadline": "2027-01-15",
+      "prize": null,
+      "team": {
+        "min": 3,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://doubleslash5.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "syntax-hacks-2026",
+      "name": "Syntax Hacks 2026",
+      "organizer": "Syntax Hacks Team",
+      "url": "https://syntax-hacks-2026.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-14",
+      "ends_on": "2027-01-17",
+      "deadline": "2027-01-17",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://syntax-hacks-2026.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "frostbyte-2027",
+      "name": "FrostByte",
+      "organizer": "FrostByte",
+      "url": "https://frost-byte.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-01-02",
+      "ends_on": "2027-01-17",
+      "deadline": "2027-01-17",
+      "prize": {
+        "amount": 64343.0,
+        "currency": "USD",
+        "text": "$64,343"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "health",
+        "ai",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://frost-byte.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "hackstorm-3-0-sense-think-and-act-2027",
@@ -2849,6 +4371,77 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "hacktu-8-0-2027",
+      "name": "HackTU 8.0",
+      "organizer": null,
+      "url": "https://hacktu.ccstiet.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Patiala",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-02-06",
+      "ends_on": "2027-02-07",
+      "deadline": "2027-01-18",
+      "prize": null,
+      "team": {
+        "min": 4,
+        "max": 5
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/hacktu-8-0",
+          "seen_at": "2026-12-11T21:44:33Z"
+        },
+        {
+          "kind": "devfolio",
+          "url": "https://hacktu-8.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hack2027-2027",
+      "name": "HACK2027",
+      "organizer": null,
+      "url": "https://hack2027.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Chennai",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-02-18",
+      "ends_on": "2027-02-19",
+      "deadline": "2027-01-19",
+      "prize": null,
+      "team": {
+        "min": 2,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://hack2027.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "hoya-hacks-2027",
       "name": "Hoya Hacks 2027",
       "organizer": "Hoya Hacks",
@@ -2887,6 +4480,171 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "texus-2027",
+      "name": "Texus 2027",
+      "organizer": null,
+      "url": "https://texus27.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Chennai",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-01-31",
+      "ends_on": "2027-01-31",
+      "deadline": "2027-01-24",
+      "prize": null,
+      "team": {
+        "min": 2,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://texus27.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "unihacks-2026",
+      "name": "unihacks",
+      "organizer": "VidOpt LLC",
+      "url": "https://unihacks-youth.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-15",
+      "ends_on": "2027-01-25",
+      "deadline": "2027-01-25",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "education",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://unihacks-youth.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "twilio-voice-ai-hackathon-2026",
+      "name": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio",
+      "url": "https://twilio.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-01",
+      "ends_on": "2027-01-25",
+      "deadline": "2027-01-25",
+      "prize": {
+        "amount": 30000.0,
+        "currency": "USD",
+        "text": "$30,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://twilio.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hackrise-26-2026",
+      "name": "HACKRISE'26",
+      "organizer": "Mulearn MBCCET ",
+      "url": "https://hackrise-26.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-29",
+      "ends_on": "2027-01-31",
+      "deadline": "2027-01-31",
+      "prize": {
+        "amount": 1000.0,
+        "currency": "INR",
+        "text": "₹ 1,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://hackrise-26.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "h-a-r-d-hack-2027",
+      "name": "H.A.R.D. Hack 2027",
+      "organizer": "HKN (Eta Kappa Nu)",
+      "url": "https://h-a-r-d-hack-2027.devpost.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": null,
+        "country": null,
+        "venue": "University of California - Jacobs Hall"
+      },
+      "starts_on": "2027-01-30",
+      "ends_on": "2027-01-31",
+      "deadline": "2027-01-31",
+      "prize": {
+        "amount": 300.0,
+        "currency": "USD",
+        "text": "$300"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "education",
+        "health"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://h-a-r-d-hack-2027.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "hackout-2027-2026",
       "name": "HackOut! 2027",
       "organizer": "BranchOut!",
@@ -2920,6 +4678,68 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "build-with-ai-pico-space-program-2026",
+      "name": "Build with AI - PICO Space Program",
+      "organizer": "XR Bootcamp",
+      "url": "https://pico-space-program.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-18",
+      "ends_on": "2027-02-01",
+      "deadline": "2027-02-01",
+      "prize": {
+        "amount": 51000.0,
+        "currency": "USD",
+        "text": "$51,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://pico-space-program.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "sunnyhacks-jan-2027",
+      "name": "SunnyHacks Jan 2027",
+      "organizer": "SunnyHacks",
+      "url": "https://sunnyhacks-jan-2027.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-01-25",
+      "ends_on": "2027-02-01",
+      "deadline": "2027-02-01",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://sunnyhacks-jan-2027.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "hacktitan-2027",
       "name": "HackTitan",
       "organizer": "IWU",
@@ -2950,6 +4770,42 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "decisions-modeling-for-greater-philadelphia-2027",
+      "name": "Decisions Modeling for Greater Philadelphia",
+      "organizer": "Pennovation Works",
+      "url": "https://tbd-hackathon.devpost.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": null,
+        "country": null,
+        "venue": "Pennovation Works"
+      },
+      "starts_on": "2027-02-06",
+      "ends_on": "2027-02-06",
+      "deadline": "2027-02-06",
+      "prize": {
+        "amount": 100.0,
+        "currency": "USD",
+        "text": "$100"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://tbd-hackathon.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "diversion-2k27-2027",
@@ -3022,6 +4878,234 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "agentra-2k26-2026",
+      "name": "AGENTRA 2K26",
+      "organizer": "Innovation Hacks",
+      "url": "https://agentra-2k26.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-12-04",
+      "ends_on": "2027-02-12",
+      "deadline": "2027-02-12",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://agentra-2k26.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "burhacks-ai-for-the-little-things-2027",
+      "name": "BurHacks - AI For The Little Things",
+      "organizer": "BurHacks",
+      "url": "https://burhacks.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-02-05",
+      "ends_on": "2027-02-12",
+      "deadline": "2027-02-12",
+      "prize": {
+        "amount": 2090.0,
+        "currency": "USD",
+        "text": "$2,090"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "hardware",
+        "ai",
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://burhacks.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "ai-for-human-impact-2027",
+      "name": "AI for Human Impact",
+      "organizer": "AI for Human Impact",
+      "url": "https://aiforhumanimpact.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-02-06",
+      "ends_on": "2027-02-13",
+      "deadline": "2027-02-13",
+      "prize": {
+        "amount": 10200.0,
+        "currency": "USD",
+        "text": "$10,200"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://aiforhumanimpact.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "ntu-beyond-binary-techathon-2027",
+      "name": "NTU Beyond Binary Techathon 2027",
+      "organizer": "NTU Women In Tech",
+      "url": "https://ntu-beyond-binary-2027.devpost.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": null,
+        "country": null,
+        "venue": "Singapore"
+      },
+      "starts_on": "2027-02-09",
+      "ends_on": "2027-02-13",
+      "deadline": "2027-02-13",
+      "prize": {
+        "amount": 10000.0,
+        "currency": "USD",
+        "text": "$10,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://ntu-beyond-binary-2027.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "teens-in-ai-global-challenge-2027-2026",
+      "name": "Teens in AI Global Challenge 2027",
+      "organizer": "Teens in AI",
+      "url": "https://teens-in-ai.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2026-11-15",
+      "ends_on": "2027-02-15",
+      "deadline": "2027-02-15",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://teens-in-ai.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "launchly-project-sprint-2027",
+      "name": "Launchly Project Sprint",
+      "organizer": "Launchly",
+      "url": "https://launchlyapp.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-01-27",
+      "ends_on": "2027-02-24",
+      "deadline": "2027-02-24",
+      "prize": {
+        "amount": 1500.0,
+        "currency": "USD",
+        "text": "$1,500"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "social-impact"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://launchlyapp.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hacktcnj-2027",
+      "name": "HackTCNJ 2027",
+      "organizer": "HackTCNJ",
+      "url": "https://hacktcnj-2027.devpost.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": null,
+        "country": null,
+        "venue": "The College of New Jersey"
+      },
+      "starts_on": "2027-02-27",
+      "ends_on": "2027-02-28",
+      "deadline": "2027-02-28",
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "open",
+        "security"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://hacktcnj-2027.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "tech-to-treasure-hackathon-2027",
       "name": "Tech to Treasure Hackathon",
       "organizer": "bin to better",
@@ -3058,6 +5142,39 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "educ-a-thon-27-2027",
+      "name": "EDUC-A-THON '27",
+      "organizer": null,
+      "url": "https://educathon.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Kolkata",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-03-27",
+      "ends_on": "2027-03-28",
+      "deadline": "2027-03-14",
+      "prize": null,
+      "team": {
+        "min": 2,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://educathon.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "build-beyond-hackathon-2027",
@@ -3159,6 +5276,133 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "touch-some-grass-2027",
+      "name": "Touch Some Grass",
+      "organizer": null,
+      "url": "https://touch-some-grass.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Chennai",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-03-28",
+      "ends_on": "2027-03-30",
+      "deadline": "2027-03-27",
+      "prize": null,
+      "team": {
+        "min": 4,
+        "max": 5
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://touch-some-grass.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "machine-age-2027",
+      "name": "MACHINE AGE",
+      "organizer": "Paramam",
+      "url": "https://machineage.devpost.com/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-01-01",
+      "ends_on": "2027-03-31",
+      "deadline": "2027-03-31",
+      "prize": {
+        "amount": 10000.0,
+        "currency": "USD",
+        "text": "$10,000"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://machineage.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "off-the-way-2027",
+      "name": "Off The Way",
+      "organizer": null,
+      "url": "https://off-the-way.devfolio.co/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Mumbai",
+        "country": "IN",
+        "venue": null
+      },
+      "starts_on": "2027-04-30",
+      "ends_on": "2027-05-01",
+      "deadline": "2027-04-10",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://off-the-way.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "susegad-sprint-2027",
+      "name": "Susegad Sprint 2027",
+      "organizer": null,
+      "url": "https://susegad-sprint-1.devfolio.co/",
+      "summary": null,
+      "format": "online",
+      "location": null,
+      "starts_on": "2027-04-21",
+      "ends_on": "2027-05-14",
+      "deadline": "2027-04-21",
+      "prize": null,
+      "team": {
+        "min": 1,
+        "max": 4
+      },
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "devfolio",
+          "url": "https://susegad-sprint-1.devfolio.co/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "bearhacks-2027",
       "name": "BearHacks 2027",
       "organizer": "BearHacks",
@@ -3193,6 +5437,42 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "developerweek-new-york-2027-hackathon-2027",
+      "name": "DeveloperWeek New York 2027 Hackathon",
+      "organizer": "DevNetwork",
+      "url": "https://developerweek-new-york-2027.devpost.com/",
+      "summary": null,
+      "format": "hybrid",
+      "location": {
+        "city": null,
+        "country": null,
+        "venue": "Meadowlands Exposition Center"
+      },
+      "starts_on": "2027-05-31",
+      "ends_on": "2027-06-17",
+      "deadline": "2027-06-17",
+      "prize": {
+        "amount": 12500.0,
+        "currency": "USD",
+        "text": "$12,500"
+      },
+      "team": null,
+      "eligibility": null,
+      "themes": [
+        "ai"
+      ],
+      "sources": [
+        {
+          "kind": "devpost",
+          "url": "https://developerweek-new-york-2027.devpost.com/",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "phystech-2027-physical-activity-and-technology-hack-day-2026",
@@ -3796,6 +6076,66 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "hack-canada-2027",
+      "name": "Hack Canada 2027",
+      "organizer": null,
+      "url": "https://hackcanada.org",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Toronto",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-01-08",
+      "ends_on": "2027-01-10",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/hack-canada-2027",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "shehacks-11-2027",
+      "name": "SheHacks+ 11",
+      "organizer": null,
+      "url": "https://www.shehacks.ca/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "London",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-01-08",
+      "ends_on": "2027-01-10",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/shehacks-11",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "deltahacks-2027",
       "name": "DeltaHacks",
       "organizer": null,
@@ -3824,6 +6164,36 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "sb-hacks-xiii-2027",
+      "name": "SB Hacks XIII",
+      "organizer": null,
+      "url": "https://sbhacks.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Isla Vista",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-01-09",
+      "ends_on": "2027-01-10",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/sb-hacks-xiii",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "uofthacks-2027",
@@ -3886,6 +6256,36 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "datahacks-2027",
+      "name": "DataHacks",
+      "organizer": null,
+      "url": "https://datahacks.ds3ucsd.com",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "La Jolla",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-01-16",
+      "ends_on": "2027-01-17",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/datahacks-26",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "hackbi-x-2027",
       "name": "HackBI X",
       "organizer": null,
@@ -3914,6 +6314,36 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "mchacks-14-2027",
+      "name": "McHacks 14",
+      "organizer": null,
+      "url": "https://mchacks.ca/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Montreal",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-01-16",
+      "ends_on": "2027-01-17",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/mchacks-14",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "nwhacks-2027",
@@ -3976,6 +6406,66 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "boilermake-xiv-2027",
+      "name": "Boilermake XIV",
+      "organizer": null,
+      "url": "https://boilermake.org/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "West Lafayette",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-01-22",
+      "ends_on": "2027-01-24",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/boilermake-xiv",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "technova-2027",
+      "name": "TechNova",
+      "organizer": null,
+      "url": "https://itstechnova.org/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Waterloo",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-01-22",
+      "ends_on": "2027-01-24",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/technova-19",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "hackville-2027",
       "name": "Hackville 2027",
       "organizer": null,
@@ -4034,6 +6524,186 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "hackhive-2027",
+      "name": "HackHive",
+      "organizer": null,
+      "url": "https://www.hackhive.ca/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Oshawa",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-01-29",
+      "ends_on": "2027-01-31",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/hackhive-d1",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "qhacks-2027",
+      "name": "QHacks",
+      "organizer": null,
+      "url": "https://qhacks.io",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Kingston",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-01-29",
+      "ends_on": "2027-01-31",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/qhacks-9c-3317",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "code-for-change-2027",
+      "name": "Code for Change",
+      "organizer": null,
+      "url": "https://code-4-change.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Gainesville",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-01-30",
+      "ends_on": "2027-01-31",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/code-for-change-a8",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "hackbu-2027",
+      "name": "HackBU",
+      "organizer": null,
+      "url": "https://hackbu.org/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Vestal",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-01-30",
+      "ends_on": "2027-01-31",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/hackbu-31",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "leedshack-2027",
+      "name": "LeedsHack 2027",
+      "organizer": null,
+      "url": "https://leedshack.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Leeds",
+        "country": "GB",
+        "venue": null
+      },
+      "starts_on": "2027-01-30",
+      "ends_on": "2027-01-31",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/leedshack-2027",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "tamuhack-2027",
+      "name": "TAMUhack 2027",
+      "organizer": null,
+      "url": "https://th27.tamuhack.org/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "College Station",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-01-30",
+      "ends_on": "2027-01-31",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/tamuhack-2027",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "beachhack-season-8-2027",
@@ -4126,6 +6796,36 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "conuhacksxi-2027",
+      "name": "ConUHacksXI",
+      "organizer": null,
+      "url": "https://www.conuhacks.io/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Montreal",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-02-06",
+      "ends_on": "2027-02-07",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/conuhacksxi",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "hack-ncstate-2027",
       "name": "Hack_NCState",
       "organizer": null,
@@ -4156,6 +6856,36 @@
       "updated_at": "2026-11-11T22:44:22Z"
     },
     {
+      "id": "hackduke-2027",
+      "name": "HackDuke",
+      "organizer": null,
+      "url": "https://hackduke.org/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Durham",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-02-06",
+      "ends_on": "2027-02-07",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/hackduke-67",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
       "id": "innovateher-2027",
       "name": "InnovateHer",
       "organizer": null,
@@ -4184,6 +6914,36 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "mac-a-thon-2027",
+      "name": "Mac-a-Thon",
+      "organizer": null,
+      "url": "https://macathon.com/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Hamilton",
+        "country": "CA",
+        "venue": null
+      },
+      "starts_on": "2027-02-06",
+      "ends_on": "2027-02-07",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/mac-a-thon-06",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "spartahack-2027",
@@ -4304,6 +7064,36 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "ticket-to-hack-2027",
+      "name": "Ticket to Hack",
+      "organizer": null,
+      "url": "https://ticket-to-hack.vercel.app/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Charlottesville",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-02-20",
+      "ends_on": "2027-02-21",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/ticket-to-hack",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "hackillinois-2027",
@@ -4544,6 +7334,66 @@
       "confidence": null,
       "added_at": "2026-11-11T22:44:22Z",
       "updated_at": "2026-11-11T22:44:22Z"
+    },
+    {
+      "id": "rockethacks-2027",
+      "name": "RocketHacks",
+      "organizer": null,
+      "url": "https://www.rockethacks.org/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "Toledo",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-03-20",
+      "ends_on": "2027-03-21",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/rockethacks-14",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
+    },
+    {
+      "id": "bitcamp-2027",
+      "name": "Bitcamp",
+      "organizer": null,
+      "url": "https://bit.camp/",
+      "summary": null,
+      "format": "in_person",
+      "location": {
+        "city": "College Park",
+        "country": "US",
+        "venue": null
+      },
+      "starts_on": "2027-03-26",
+      "ends_on": "2027-03-28",
+      "deadline": null,
+      "prize": null,
+      "team": null,
+      "eligibility": null,
+      "themes": [],
+      "sources": [
+        {
+          "kind": "mlh",
+          "url": "https://www.mlh.com/events/bitcamp-1e-d04c",
+          "seen_at": "2026-12-11T21:44:33Z"
+        }
+      ],
+      "confidence": null,
+      "added_at": "2026-12-11T21:44:33Z",
+      "updated_at": "2026-12-11T21:44:33Z"
     },
     {
       "id": "diamondhacks-2027",
